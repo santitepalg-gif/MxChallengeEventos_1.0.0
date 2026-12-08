@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="eventosmxchallenge"
+version="1.0.0"
+displayName="EventosMXChallenge"
+description='''EventosMXChallenge: eventos UHC y Lifesteal con tp aleatorio, kit temporal, espectador al morir y restauracion de inventario.'''
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.eventosmxchallenge]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.eventosmxchallenge]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
